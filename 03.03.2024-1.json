@@ -1,0 +1,25 @@
+{
+    "name": "Lisa Williams",
+    "age": 53,
+    "address": {
+        "street": "Reyes Meadows",
+        "city": "Lake Michael",
+        "state": "Oregon",
+        "zip": "25592"
+    },
+    "contact": {
+        "phone": "681.667.3801x2761",
+        "servicePhone": "800010446"
+    },
+    "birthday": "1972-30-11",
+    "ip": "42.130.217.19",
+    "foo": "bar",
+    "profile": {
+        "about": "Imagine home notice happen whole edge. Order away direction end.\nBlood they some feel. Wish knowledge ever decision who main fight group.",
+        "bio": "She occur material great eat. Test force break card national including.\nRealize drive across foreign attention job subject. Director no brother interest. Course hundred war week mother avoid."
+    },
+    "currency": [
+        "PEN",
+        "Peruvian sol"
+    ]
+}
