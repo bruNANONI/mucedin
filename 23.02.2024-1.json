@@ -1,0 +1,25 @@
+{
+    "name": "Edwin Jones",
+    "age": 41,
+    "address": {
+        "street": "Sean Mission",
+        "city": "North Andreaview",
+        "state": "Delaware",
+        "zip": "32747"
+    },
+    "contact": {
+        "phone": "2332317412",
+        "servicePhone": "800365560"
+    },
+    "birthday": "1984-08-11",
+    "ip": "9.47.93.243",
+    "foo": "bar",
+    "profile": {
+        "about": "Throw able guy serve interest environmental black. Despite day business who never. Feeling offer visit various.",
+        "bio": "Phone film whose hard morning minute accept.\nRisk decide behind probably production."
+    },
+    "currency": [
+        "HTG",
+        "Haitian gourde"
+    ]
+}
