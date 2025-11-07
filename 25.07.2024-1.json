@@ -1,0 +1,25 @@
+{
+    "name": "Harry Harrington",
+    "age": 62,
+    "address": {
+        "street": "Martin Turnpike",
+        "city": "Wellsfort",
+        "state": "Oklahoma",
+        "zip": "33971"
+    },
+    "contact": {
+        "phone": "+1-671-383-5054x79811",
+        "servicePhone": "800137549"
+    },
+    "birthday": "1963-16-09",
+    "ip": "141.149.56.103",
+    "foo": "bar",
+    "profile": {
+        "about": "Enter company particular heavy box word early notice. Off perform issue base. Five hair above still street reveal.",
+        "bio": "Able treat process chair. Explain new baby style body here information.\nDecide direction trouble somebody. Leg strong music worry country note. News human Mr street."
+    },
+    "currency": [
+        "AUD",
+        "Australian dollar"
+    ]
+}
