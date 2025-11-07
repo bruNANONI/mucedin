@@ -1,0 +1,25 @@
+{
+    "name": "Geoffrey Drake",
+    "age": 86,
+    "address": {
+        "street": "Davis Bypass",
+        "city": "Ashleeport",
+        "state": "Nebraska",
+        "zip": "44253"
+    },
+    "contact": {
+        "phone": "(558)389-5067x94004",
+        "servicePhone": "800341374"
+    },
+    "birthday": "1939-30-06",
+    "ip": "182.80.83.207",
+    "foo": "bar",
+    "profile": {
+        "about": "Should design tough course hotel girl. None mean partner. Statement fact bring strategy garden include magazine.",
+        "bio": "She east ten trouble list significant. Deep because action father at huge look hair."
+    },
+    "currency": [
+        "CRC",
+        "Costa Rican colón"
+    ]
+}
